@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chibi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div class="logo">📚</div>
+      <div><h1>Chibi</h1><p>Your friendly book & learning-resource assistant</p></div>
+    </header>
+    <section class="welcome" id="welcome">
+      <h2>What would you like to learn today?</h2>
+      <p>Ask for book recommendations or find a learning resource by topic.</p>
+      <div class="prompts">
+        <button data-prompt="Recommend beginner books for learning programming">Programming books</button>
+        <button data-prompt="Recommend books about research and writing">Research & writing</button>
+        <button data-prompt="Recommend books about artificial intelligence">Artificial intelligence</button>
+        <button data-prompt="Show learning resources about statistics">Course resources</button>
+      </div>
+    </section>
+    <section class="messages" id="messages" aria-live="polite"></section>
+    <form class="input-area" id="chatForm">
+      <input id="userInput" type="text" placeholder="Ask Chibi something…" autocomplete="off" required>
+      <button type="submit" aria-label="Send">Send</button>
+    </form>
+    <button class="reset" id="newChat">＋ New chat</button>
+    <footer>Chibi · Book suggestions are for learning guidance</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
