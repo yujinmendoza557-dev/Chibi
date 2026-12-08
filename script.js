@@ -28,7 +28,7 @@ const resources = [
  {title:'Lesson-9-Non-Numeric-Value-Representation.pdf',topic:'Non-numeric representation',description:'Lesson resource about representing values that are not numeric.'}
 ];
 
-const API_URL = "https://chibi-backend-e2n8.onrender.com"
+const API_URL = "https://chibi-backend-e2n8.onrender.com/api/chat";
 
 const messages = document.getElementById("messages");
 const form = document.getElementById("chatForm");
