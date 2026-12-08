@@ -39,7 +39,7 @@ let chatHistory = [];
 
 function addMessage(text, who = "assistant") {
   const el = document.createElement("div");
-  el.className = 'message ${who}';
+  el.className = "message " + who;
   el.textContent = text;
   messages.appendChild(el);
   el.scrollIntoView({ behavior: "smooth", block: "end" });
@@ -48,13 +48,13 @@ function addMessage(text, who = "assistant") {
 
 function getLibraryContext() {
   const bookList = books.map(book =>
-    '${book.title} | ${book.author} | ${book.level} | ${book.category} | ${book.description}'
+    book.title + " | " + book.author + " | " + book.level + " | " + book.category + " | " + book.description
   ).join("\n");
 
   const resourceList = resources.map(resource =>
-    '${resource.title} | ${resource.topic} | ${resource.description}'
-  ).join("\n");
-
+  resource.title + " | " + resource.topic + " | " + resource.description
+).join("\n");
+ 
   return `
 AVAILABLE BOOK CATALOG:
 ${bookList}
@@ -82,7 +82,7 @@ async function submitQuery(query) {
     ...chatHistory,
     {
       role: "user",
-      content: '${getLibraryContext()}\n\nUser's message: ${q}'
+      content: getLibraryContext() + "\n\nUser's message: " + q
     }
   ].slice(-20);
 
